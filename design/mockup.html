@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio design reference</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<!--
+  DESIGN REFERENCE ONLY (made by Claude, 2 Dec 2026).
+  Open this in your browser and copy the LOOK, not this code.
+  Write your own HTML/CSS in index.html and style.css.
+  Colours + fonts: brain note projects/portfolio/code/design-spec.md
+-->
+<style>
+body{margin:0;background:#E9E2D6;padding:24px 12px}
+.note{max-width:720px;margin:0 auto 12px;font:13px Inter,sans-serif;color:#7A6A5A}
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,30px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,-25px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+@keyframes bl{50%{opacity:0}}
+.pg{max-width:720px;margin:0 auto;font-family:Inter,sans-serif;border-radius:12px;overflow:hidden;border:1px solid #D8CCBA}
+.sf{font-family:Sora,sans-serif;font-weight:600}
+.lt{background:#F3EBDF;padding:30px 26px;border-top:1px solid #E2D5C3}
+.lb{font-size:12px;font-weight:500;color:#993C1D;margin-bottom:4px}
+.h{font-size:20px;color:#2B201A;margin-bottom:16px}
+.cd{background:#FBF7F1;border:0.5px solid #E2D5C3;border-radius:14px;padding:14px;transition:transform .25s}
+.cd:hover{transform:translateY(-4px)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.m{font-size:12px;color:#7A6A5A}
+.t{font-size:14px;font-weight:500;color:#2B201A}
+.ch{display:inline-block;padding:6px 14px;border-radius:999px;background:#FBF7F1;border:0.5px solid #E2D5C3;font-size:13px;color:#2B201A;margin:0 6px 8px 0}
+.in{width:100%;box-sizing:border-box;background:#FBF7F1;border:0.5px solid #E2D5C3;border-radius:10px;padding:10px 12px;font-size:13px;color:#7A6A5A;margin-bottom:8px}
+</style>
+</head>
+<body>
+<p class="note">Design reference: copy the look, not the code. Hover the cards to see the lift.</p>
+<div class="pg">
+<div style="position:relative;overflow:hidden;background:#1E1611;padding:20px 26px 40px">
+<div style="position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(216,90,48,.45),transparent 70%);top:-60px;left:-40px;animation:d1 9s ease-in-out infinite"></div>
+<div style="position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(201,160,110,.35),transparent 70%);bottom:-120px;right:-60px;animation:d2 11s ease-in-out infinite"></div>
+<div style="position:relative;display:flex;justify-content:space-between;align-items:center;margin-bottom:34px">
+<span class="sf" style="color:#F3EBDF;font-size:17px">ofillia<span style="color:#F0997B">.</span></span>
+<div style="display:flex;gap:16px;font-size:13px;color:#C9B8A3"><span>About</span><span>Work</span><span>Contact</span></div>
+</div>
+<div style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;align-items:center">
+<div>
+<div style="font-size:14px;color:#C9B8A3;margin-bottom:10px">Hi, I'm Success Asanuvwie</div>
+<div class="sf" style="font-size:30px;line-height:1.2;color:#F3EBDF;margin-bottom:12px">I build websites that feel <span style="color:#F0997B">smooth</span> to use.</div>
+<p style="font-size:14px;color:#C9B8A3;line-height:1.6;margin:0 0 18px">Frontend developer working with HTML, CSS and JavaScript, now learning React.</p>
+<div style="display:flex;gap:10px"><span style="padding:10px 18px;border-radius:999px;font-size:13px;font-weight:500;background:#F0997B;color:#4A1B0C">See my work</span><span style="padding:10px 18px;border-radius:999px;font-size:13px;color:#F3EBDF;border:1px solid #5A4636">Contact</span></div>
+</div>
+<div style="display:flex;justify-content:center"><div style="width:200px;background:#2B201A;border:1px solid #4A3A2E;border-radius:12px;padding:12px;animation:bob 5s ease-in-out infinite;font-family:ui-monospace,monospace;font-size:12px;line-height:1.7">
+<div style="display:flex;gap:5px;margin-bottom:10px"><span style="width:8px;height:8px;border-radius:50%;background:#F0997B"></span><span style="width:8px;height:8px;border-radius:50%;background:#C9A06E"></span><span style="width:8px;height:8px;border-radius:50%;background:#7A6A5A"></span></div>
+<div style="color:#C9A06E">const <span style="color:#F3EBDF">me</span> = {</div><div style="color:#C9B8A3;padding-left:12px">name: <span style="color:#F0997B">"Success"</span>,</div><div style="color:#C9B8A3;padding-left:12px">builds: <span style="color:#F0997B">"websites"</span>,</div><div style="color:#C9B8A3;padding-left:12px">next: <span style="color:#F0997B">"React"</span><span style="display:inline-block;width:7px;height:13px;background:#F3EBDF;vertical-align:-2px;margin-left:2px;animation:bl 1s step-end infinite"></span></div><div style="color:#C9A06E">};</div>
+</div></div>
+</div>
+</div>
+<div class="lt" style="text-align:center">
+<div class="lb">About me</div>
+<div style="width:96px;height:96px;border-radius:50%;background:#EBD9C4;border:3px solid #FBF7F1;margin:8px auto 14px;display:flex;align-items:center;justify-content:center;color:#7A6A5A;font-size:12px">Your photo</div>
+<div class="sf h" style="margin-bottom:10px">From words to code</div>
+<p style="font-size:14px;color:#7A6A5A;line-height:1.7;max-width:440px;margin:0 auto">Placeholder: your own story goes here (Mass Communication graduate who fell in love with building for the web).</p>
+</div>
+<div class="lt">
+<div class="lb">Skills</div><div class="sf h">What I work with</div>
+<span class="ch">HTML</span><span class="ch">CSS</span><span class="ch">JavaScript</span><span class="ch">Tailwind CSS</span><span class="ch">Git and GitHub</span><span class="ch" style="background:#F5C4B3;border-color:#F0997B;color:#4A1B0C">Learning React</span>
+</div>
+<div class="lt">
+<div class="lb">Case studies</div><div class="sf h">Selected work</div>
+<div class="g">
+<div class="cd"><div style="height:80px;border-radius:10px;background:#EBD9C4;margin-bottom:10px"></div><div class="t">MamaCheck dashboard</div><div class="m" style="margin:2px 0 8px">Team project · JavaScript</div><div style="font-size:13px;color:#993C1D;font-weight:500">Read case study</div></div>
+<div class="cd"><div style="height:80px;border-radius:10px;background:#F5C4B3;margin-bottom:10px"></div><div class="t">E-commerce store</div><div class="m" style="margin:2px 0 8px">HTML · CSS · JS · Live</div><div style="font-size:13px;color:#993C1D;font-weight:500">Read case study</div></div>
+</div>
+</div>
+<div class="lt">
+<div class="lb">Latest on GitHub</div><div class="sf h">Fresh from my repos</div>
+<div class="g">
+<div class="cd"><div class="t">repo-name</div><div class="m" style="margin:4px 0 10px">Short description from GitHub</div><div class="m"><span style="color:#C9A06E">●</span> JavaScript · updated 2d ago</div></div>
+<div class="cd"><div class="t">repo-name</div><div class="m" style="margin:4px 0 10px">Short description from GitHub</div><div class="m"><span style="color:#F0997B">●</span> HTML · updated 1w ago</div></div>
+<div class="cd"><div class="t">repo-name</div><div class="m" style="margin:4px 0 10px">Short description from GitHub</div><div class="m"><span style="color:#993C1D">●</span> CSS · updated 3w ago</div></div>
+</div>
+<div class="m" style="margin-top:10px">Loaded automatically with fetch from the GitHub API</div>
+</div>
+<div class="lt">
+<div class="lb">Beyond code</div><div class="sf h">Other things I'm good at</div>
+<div class="g">
+<div class="cd"><div class="t">AI evaluation</div><div class="m" style="margin-top:4px">Video and image annotation against strict rubrics</div></div>
+<div class="cd"><div class="t">Prompt writing</div><div class="m" style="margin-top:4px">Writing, testing and editing AI content</div></div>
+<div class="cd"><div class="t">Video editing</div><div class="m" style="margin-top:4px">Short-form videos in CapCut</div></div>
+</div>
+</div>
+<div class="lt">
+<div class="lb">Contact</div><div class="sf h">Let's work together</div>
+<div class="g" style="align-items:start">
+<div>
+<div class="cd" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><span style="font-size:13px;color:#2B201A">your@email.com</span><span style="font-size:12px;font-weight:500;color:#993C1D">Copy</span></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="ch">LinkedIn</span><span class="ch">GitHub</span></div>
+<span style="display:inline-block;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:500;background:#2B201A;color:#F3EBDF">Download CV</span>
+</div>
+<div><div class="in">Your name</div><div class="in">Your email</div><div class="in" style="height:60px">Message</div><span style="display:inline-block;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:500;background:#F0997B;color:#4A1B0C">Send message</span></div>
+</div>
+</div>
+<div style="background:#1E1611;padding:16px 26px;display:flex;justify-content:space-between;font-size:12px;color:#C9B8A3"><span class="sf" style="color:#F3EBDF">ofillia<span style="color:#F0997B">.</span></span><span>© 2026 Success Asanuvwie</span></div>
+</div>
+</body>
+</html>

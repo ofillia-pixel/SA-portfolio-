@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success Asanuvwie Portfolio</title>
+    <!-- google fonts  -->
+     <!-- sora -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <!-- inter -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- css -->
+    <link rel="stylesheet" href="css/portfolio.css">
+    <!-- css -->
+    <script src="javascript/portfolio.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <div class="glow glow-coral"></div>
+        <div class="glow glow-caramel"></div>
+        <div class="head">
+            <!-- logo -->
+             <h3 class="logo">Ofillia<span class="head-dot">.</span></h3>
+
+             <!-- nav -->
+              <nav>
+                <a id="about" href="#about-sec">About</a>
+                <a id="work" href="#case-sec">Work</a>
+                <a id="contact" href="#contact-sec">Contact</a>
+              </nav>
+        </div>
+        <!-- header info -->
+         <div class="head-info">
+            <div class="head-text">
+            <p>Hi, I'm Success Asanuvwie</p>
+
+            <h1>I build websites that feel <span class="text-coral">smooth</span> to use.</h1>
+
+            <p>Frontend developer working on HTML, CSS and JavaScript, now learning React</p>
+             
+             <div class="head-links"><a href="#case-sec" class="link-coral">See my work</a> <a href="#contact-sec" class="link-espresso">Contact</a></div>            
+            </div>
+            <!-- code card -->
+             <div id="code-card" class="head-card">
+              <div class="card-dots"><span class="coral-dot"></span> <span class="biege-dot"></span> <span class="brown-dot"></span> </div>
+
+              <div class="card-text">
+               <p><span class="brown-text">const</span> <span class="cream-text">me</span> <span class="brown-text">= {</span></p> 
+                <p><span class="beige-text">name:</span> <span class="coral-text">"Success"</span><span class="beige-text">,</span> </p> 
+                <p><span class="beige-text">builds:</span> <span class="coral-text">"Websites"</span><span class="beige-text">,</span></p> 
+                <p><span class="beige-text">next:</span> <span class="coral-text">"React" <span class="cursor"></span></span></p>
+                <p class="brown-text">};</p>
+              </div>
+
+             </div>
+
+         </div>
+
+     </header>
+    
+     <!-- about me -->
+      <section id="about-sec" class="about-sec fade-up">
+        <small>About me</small>
+
+        <!-- image -->
+         <div class="image"><img src="images/ofi3.JPG" alt="success image"></div>
+         <h3>From words to code</h3>
+         <p>Detail-oriented Mass Communication graduate, I fell in love with frontend web development and build responsive web interfaces.</p>
+      </section>
+
+      <!-- skills -->
+       <section class="skills-sec fade-up" >
+        <small class="skills">Skills</small>
+        <h3>What I work with</h3>
+
+        <div class="skill-set">
+            <p class="skill-plain" >HTML</p>
+            <p class="skill-plain" >CSS</p>
+            <p class="skill-plain" >JavaScript</p>
+            <p class="skill-plain" >Tailwind CSS</p>
+            <p class="skill-plain" >Git and Github</p>
+            <p class="skill-coral">Learning React</p>
+        </div>
+       </section>
+
+       <!-- case studies -->
+        <section id="case-sec" class="case-sec fade-up">
+            <small class="case">Case studies</small>
+            <h3>Selected Work</h3>
+             
+            <div class="case-cards">
+                <!-- card -->
+                 <div class="case-card">
+                    <img src="images/mamacheck.png" alt="mamaCheck Screenshot">
+
+                    <div class="case-info">
+                    <div class="info-left">
+                         <h4>MamaCheck: maternal health app (team buildathon)</h4>
+                     <p>I built the red-flag alerts, ANC tracker and admin reporting pages:
+                         The JS loads patient data, shows danger-sign alerts, 
+                        the admin report pages filters and finds each Woman and CHEW detail,
+                         also displaying their stats in counts and diagrams</p>
+                     <p>HTML · CSS · JavaScript (DOM, events)</p>
+                    </div>
+                     <a href="https://github.com/Freeman1554/Mama-Check-Frontend" class="case-link">View Code</a>
+                    </div>
+                 </div>
+                <!-- card -->
+                 <div class="case-card">
+                    <img src="images/ecommerce.png" alt="E-commerce Screenshot">
+
+                    <div class="case-info">
+                     <div class="info-left">
+                         <h4>Sparkel: ecommerce fashion website (self built)</h4>
+                     <p>I built the user interface of the site using HTML, CSS and JavaScript.
+                        Using Url search params to find each clothing and working the javascript logic
+                        like adding to cart, cart total, cart summary and checkout page.
+                     </p>
+                     <p>HTML · CSS · JavaScript · Live (DOM, events)</p>
+                    </div>
+                     <a href="https://github.com/ofillia-pixel/Ecommerce-CS" class="case-link">View Code</a>
+                     <a href="https://first-ecommerce-deployment.netlify.app/" class="case-link">View Site</a>
+                    </div>
+                 </div>
+               
+            </div>
+        </section>
+
+        <!-- github -->
+         <section id="github-sec" class="github-sec fade-up">
+             <small class="github">Latest on GitHub</small>
+             <h3>Fresh from my repos</h3>
+             <!-- github cards -->
+             <div class="github-cards">
+                <!-- card populated by javascript-->
+                                
+             </div>
+             <small class="latest-text">Loaded automatically with fetch from the GitHub API</small>
+         </section>
+
+         <!-- beyond code -->
+          <section id="beyond-sec" class="beyond-sec fade-up" >
+            <small class="beyond">Beyond code</small>
+             <h3>Other things I'm good at</h3>
+             <!-- beyond cards -->
+              <div class="beyond-cards">
+                <!-- card -->
+                 <div class="beyond-card">
+                    <h4>AI evaluation</h4>
+                    <p>Video and image annotation against strict rubrics</p>
+                 </div>
+                <!-- card -->
+                 <div class="beyond-card">
+                    <h4>Prompt writing</h4>
+                    <p>Writing, testing and editing AI content</p>
+                 </div>
+                <!-- card -->
+                 <div class="beyond-card">
+                    <h4>Ai content creator/Video editor</h4>
+                    <p>Short-form videos in CapCut</p>
+                 </div>
+                <!-- card -->
+                 <div class="beyond-card">
+                    <h4>Voice talent/Language</h4>
+                    <p>native fluency in Nigerian English and Nigerian Pidgin alongside fluent Standard English.
+                         Experienced in recording clean, expressive narration</p>
+                 </div>
+              </div>
+          </section>
+
+          <!-- contact -->
+           <section id="contact-sec" class="contact-sec fade-up">
+            <small class="contact">Contact</small>
+             <h3>Let's work together</h3>
+             <!--personal info contact -->
+             <div class="contact-info">
+                <!-- info -->
+                <div class="info">
+                    <div class="email-copy"><p>successasanuvwie@gmail.com</p> <small class="copy-btn">Copy</small></div>
+                   <div class="info-links">
+                     <a href="https://www.linkedin.com/in/success-asanuvwie-54263a26a/" class="linkedin-link">LinkedIn</a>
+                    <a href="https://github.com/ofillia-pixel" class="github-link">GitHub</a>
+                   </div>
+                    <a href="Success_Asanuvwie_Resume_General_.pdf" download class="download">Download CV</a>
+                </div>
+                <!-- contact -->
+                 <div class="contact">
+                 <form action="https://formspree.io/f/mgayvgqy" method="POST">
+                     <input type="text" name="name" placeholder="Your name" required>
+                     <input type="email" name="email" id="" placeholder="Your email" required>
+                     <textarea name="message" id="" placeholder="Message" required></textarea>
+                        <button type="submit" class="send-btn">Send message</button>
+                 </form>
+                 </div>
+
+             </div>
+           </section>
+
+           <footer>
+            <a href="index.html"><h4 class="logo">Ofillia <span class="head-dot">.</span></h4></a>
+            <p>&copy; 2026 Success Asanuvwie. All rights reserved.</p>
+           </footer>
+</body>
+</html>
